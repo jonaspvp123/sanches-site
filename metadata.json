@@ -1,0 +1,6 @@
+{
+  "name": "Sanches Odontologia",
+  "description": "Website premium, moderno e persuasivo para clínica odontológica de alto padrão em São Carlos/SP.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
